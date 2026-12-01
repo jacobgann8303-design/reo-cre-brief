@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 23,
-  "streak": 69,
+  "concept_index": 24,
+  "streak": 70,
   "entries": [
     {
       "date": "2026-08-25",
@@ -682,25 +682,29 @@
         "ARGUS"
       ],
       "open_thread": "If a building's leases are full of heavy free-rent concessions, how does an appraiser decide which rent number \u2014 face or effective \u2014 to use when valuing the property?"
+    },
+    {
+      "date": "2026-12-01",
+      "treasury_10y": 4.94,
+      "concept": "Escalations and CPI bumps.",
+      "reviewed": [
+        "Loan-to-value and loan-to-cost",
+        "CMBS"
+      ],
+      "open_thread": "If a lease has a CPI cap \u2014 say, \"CPI bump but never more than 4%\" \u2014 who benefits when inflation runs above that cap, and how does that cap affect what the building is worth to a buyer?"
     }
   ],
   "last_entry": {
-    "date": "2026-11-27",
-    "treasury_10y": 4.91,
-    "concept": "Free rent and effective rent",
+    "date": "2026-12-01",
+    "treasury_10y": 4.94,
+    "concept": "Escalations and CPI bumps.",
     "reviewed": [
-      "Debt service coverage ratio",
-      "ARGUS"
+      "Loan-to-value and loan-to-cost",
+      "CMBS"
     ],
-    "open_thread": "If a building's leases are full of heavy free-rent concessions, how does an appraiser decide which rent number \u2014 face or effective \u2014 to use when valuing the property?"
+    "open_thread": "If a lease has a CPI cap \u2014 say, \"CPI bump but never more than 4%\" \u2014 who benefits when inflation runs above that cap, and how does that cap affect what the building is worth to a buyer?"
   },
   "schedule": [
-    {
-      "concept": "CMBS",
-      "taught_at": 29,
-      "due_at": 60,
-      "stage": 2
-    },
     {
       "concept": "REIT structure",
       "taught_at": 30,
@@ -872,8 +876,8 @@
     {
       "concept": "Loan-to-value and loan-to-cost",
       "taught_at": 58,
-      "due_at": 59,
-      "stage": 0
+      "due_at": 74,
+      "stage": 1
     },
     {
       "concept": "The capital stack",
@@ -939,6 +943,12 @@
       "concept": "Free rent and effective rent",
       "taught_at": 69,
       "due_at": 70,
+      "stage": 0
+    },
+    {
+      "concept": "Escalations and CPI bumps.",
+      "taught_at": 70,
+      "due_at": 71,
       "stage": 0
     }
   ]
