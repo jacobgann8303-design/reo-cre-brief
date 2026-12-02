@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 24,
-  "streak": 70,
+  "concept_index": 25,
+  "streak": 71,
   "entries": [
     {
       "date": "2026-08-25",
@@ -692,25 +692,29 @@
         "CMBS"
       ],
       "open_thread": "If a lease has a CPI cap \u2014 say, \"CPI bump but never more than 4%\" \u2014 who benefits when inflation runs above that cap, and how does that cap affect what the building is worth to a buyer?"
+    },
+    {
+      "date": "2026-12-02",
+      "treasury_10y": 4.93,
+      "concept": "Anchor tenant and co-tenancy clauses",
+      "reviewed": [
+        "The capital stack",
+        "REIT structure"
+      ],
+      "open_thread": ""
     }
   ],
   "last_entry": {
-    "date": "2026-12-01",
-    "treasury_10y": 4.94,
-    "concept": "Escalations and CPI bumps.",
+    "date": "2026-12-02",
+    "treasury_10y": 4.93,
+    "concept": "Anchor tenant and co-tenancy clauses",
     "reviewed": [
-      "Loan-to-value and loan-to-cost",
-      "CMBS"
+      "The capital stack",
+      "REIT structure"
     ],
-    "open_thread": "If a lease has a CPI cap \u2014 say, \"CPI bump but never more than 4%\" \u2014 who benefits when inflation runs above that cap, and how does that cap affect what the building is worth to a buyer?"
+    "open_thread": ""
   },
   "schedule": [
-    {
-      "concept": "REIT structure",
-      "taught_at": 30,
-      "due_at": 61,
-      "stage": 2
-    },
     {
       "concept": "FFO and AFFO",
       "taught_at": 31,
@@ -882,8 +886,8 @@
     {
       "concept": "The capital stack",
       "taught_at": 59,
-      "due_at": 60,
-      "stage": 0
+      "due_at": 75,
+      "stage": 1
     },
     {
       "concept": "Equity waterfall and promote",
@@ -949,6 +953,12 @@
       "concept": "Escalations and CPI bumps.",
       "taught_at": 70,
       "due_at": 71,
+      "stage": 0
+    },
+    {
+      "concept": "Anchor tenant and co-tenancy clauses",
+      "taught_at": 71,
+      "due_at": 72,
       "stage": 0
     }
   ]
