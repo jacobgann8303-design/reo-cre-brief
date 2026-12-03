@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 25,
-  "streak": 71,
+  "concept_index": 26,
+  "streak": 72,
   "entries": [
     {
       "date": "2026-08-25",
@@ -702,17 +702,27 @@
         "REIT structure"
       ],
       "open_thread": ""
+    },
+    {
+      "date": "2026-12-03",
+      "treasury_10y": 5.06,
+      "concept": "Lease rollover risk and the maturity wall.",
+      "reviewed": [
+        "Cap rate",
+        "NOI"
+      ],
+      "open_thread": "With $4.88B in CMBS maturing in December and rates at 5.06%, which property type faces the most dangerous combination of lease rollover and loan maturity in 2027?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-02",
-    "treasury_10y": 4.93,
-    "concept": "Anchor tenant and co-tenancy clauses",
+    "date": "2026-12-03",
+    "treasury_10y": 5.06,
+    "concept": "Lease rollover risk and the maturity wall.",
     "reviewed": [
-      "The capital stack",
-      "REIT structure"
+      "Cap rate",
+      "NOI"
     ],
-    "open_thread": ""
+    "open_thread": "With $4.88B in CMBS maturing in December and rates at 5.06%, which property type faces the most dangerous combination of lease rollover and loan maturity in 2027?"
   },
   "schedule": [
     {
@@ -814,14 +824,14 @@
     {
       "concept": "Cap rate",
       "taught_at": 47,
-      "due_at": 61,
-      "stage": 1
+      "due_at": 86,
+      "stage": 2
     },
     {
       "concept": "NOI",
       "taught_at": 48,
-      "due_at": 61,
-      "stage": 1
+      "due_at": 86,
+      "stage": 2
     },
     {
       "concept": "Price per square foot",
@@ -959,6 +969,12 @@
       "concept": "Anchor tenant and co-tenancy clauses",
       "taught_at": 71,
       "due_at": 72,
+      "stage": 0
+    },
+    {
+      "concept": "Lease rollover risk and the maturity wall.",
+      "taught_at": 72,
+      "due_at": 73,
       "stage": 0
     }
   ]
