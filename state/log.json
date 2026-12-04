@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 26,
-  "streak": 72,
+  "concept_index": 27,
+  "streak": 73,
   "entries": [
     {
       "date": "2026-08-25",
@@ -712,17 +712,27 @@
         "NOI"
       ],
       "open_thread": "With $4.88B in CMBS maturing in December and rates at 5.06%, which property type faces the most dangerous combination of lease rollover and loan maturity in 2027?"
+    },
+    {
+      "date": "2026-12-04",
+      "treasury_10y": 5.07,
+      "concept": "Percentage rent",
+      "reviewed": [
+        "Equity waterfall and promote",
+        "IRR vs. equity multiple"
+      ],
+      "open_thread": "With retail sales data weak and the 10-year at 5.07%, are landlords better off negotiating higher base rents or more aggressive percentage rent clauses in new leases right now?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-03",
-    "treasury_10y": 5.06,
-    "concept": "Lease rollover risk and the maturity wall.",
+    "date": "2026-12-04",
+    "treasury_10y": 5.07,
+    "concept": "Percentage rent",
     "reviewed": [
-      "Cap rate",
-      "NOI"
+      "Equity waterfall and promote",
+      "IRR vs. equity multiple"
     ],
-    "open_thread": "With $4.88B in CMBS maturing in December and rates at 5.06%, which property type faces the most dangerous combination of lease rollover and loan maturity in 2027?"
+    "open_thread": "With retail sales data weak and the 10-year at 5.07%, are landlords better off negotiating higher base rents or more aggressive percentage rent clauses in new leases right now?"
   },
   "schedule": [
     {
@@ -902,14 +912,14 @@
     {
       "concept": "Equity waterfall and promote",
       "taught_at": 60,
-      "due_at": 61,
-      "stage": 0
+      "due_at": 77,
+      "stage": 1
     },
     {
       "concept": "IRR vs. equity multiple",
       "taught_at": 61,
-      "due_at": 62,
-      "stage": 0
+      "due_at": 77,
+      "stage": 1
     },
     {
       "concept": "Cash-on-cash return",
@@ -975,6 +985,12 @@
       "concept": "Lease rollover risk and the maturity wall.",
       "taught_at": 72,
       "due_at": 73,
+      "stage": 0
+    },
+    {
+      "concept": "Percentage rent",
+      "taught_at": 73,
+      "due_at": 74,
       "stage": 0
     }
   ]
