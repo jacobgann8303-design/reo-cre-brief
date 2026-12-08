@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 28,
-  "streak": 74,
+  "concept_index": 29,
+  "streak": 75,
   "entries": [
     {
       "date": "2026-08-25",
@@ -732,25 +732,29 @@
         "Price per square foot"
       ],
       "open_thread": "With CAM costs rising as insurance and financing expenses stay elevated, are tenants better off pushing for a hard CAM cap or negotiating a narrower list of what expenses the landlord can include in CAM?"
+    },
+    {
+      "date": "2026-12-08",
+      "treasury_10y": 5.01,
+      "concept": "CMBS",
+      "reviewed": [
+        "Cash-on-cash return",
+        "1031 exchange"
+      ],
+      "open_thread": "With CMBS loans stuck past maturity as rates hold above 5%, what happens first \u2014 do lenders extend and pretend, or do we start seeing forced sales hit the market in 2027?"
     }
   ],
   "last_entry": {
     "date": "2026-12-08",
     "treasury_10y": 5.01,
-    "concept": "Common area maintenance (CAM) reconciliation.",
+    "concept": "CMBS",
     "reviewed": [
-      "FFO and AFFO",
-      "Price per square foot"
+      "Cash-on-cash return",
+      "1031 exchange"
     ],
-    "open_thread": "With CAM costs rising as insurance and financing expenses stay elevated, are tenants better off pushing for a hard CAM cap or negotiating a narrower list of what expenses the landlord can include in CAM?"
+    "open_thread": "With CMBS loans stuck past maturity as rates hold above 5%, what happens first \u2014 do lenders extend and pretend, or do we start seeing forced sales hit the market in 2027?"
   },
   "schedule": [
-    {
-      "concept": "1031 exchange",
-      "taught_at": 32,
-      "due_at": 64,
-      "stage": 2
-    },
     {
       "concept": "Opportunity zones.",
       "taught_at": 33,
@@ -928,8 +932,8 @@
     {
       "concept": "Cash-on-cash return",
       "taught_at": 62,
-      "due_at": 63,
-      "stage": 0
+      "due_at": 79,
+      "stage": 1
     },
     {
       "concept": "Going-in vs. exit cap rate",
@@ -1001,6 +1005,12 @@
       "concept": "Common area maintenance (CAM) reconciliation.",
       "taught_at": 74,
       "due_at": 75,
+      "stage": 0
+    },
+    {
+      "concept": "CMBS",
+      "taught_at": 75,
+      "due_at": 76,
       "stage": 0
     }
   ]
