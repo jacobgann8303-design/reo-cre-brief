@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 27,
-  "streak": 73,
+  "concept_index": 28,
+  "streak": 74,
   "entries": [
     {
       "date": "2026-08-25",
@@ -722,25 +722,29 @@
         "IRR vs. equity multiple"
       ],
       "open_thread": "With retail sales data weak and the 10-year at 5.07%, are landlords better off negotiating higher base rents or more aggressive percentage rent clauses in new leases right now?"
+    },
+    {
+      "date": "2026-12-08",
+      "treasury_10y": 5.01,
+      "concept": "Common area maintenance (CAM) reconciliation.",
+      "reviewed": [
+        "FFO and AFFO",
+        "Price per square foot"
+      ],
+      "open_thread": "With CAM costs rising as insurance and financing expenses stay elevated, are tenants better off pushing for a hard CAM cap or negotiating a narrower list of what expenses the landlord can include in CAM?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-04",
-    "treasury_10y": 5.07,
-    "concept": "Percentage rent",
+    "date": "2026-12-08",
+    "treasury_10y": 5.01,
+    "concept": "Common area maintenance (CAM) reconciliation.",
     "reviewed": [
-      "Equity waterfall and promote",
-      "IRR vs. equity multiple"
+      "FFO and AFFO",
+      "Price per square foot"
     ],
-    "open_thread": "With retail sales data weak and the 10-year at 5.07%, are landlords better off negotiating higher base rents or more aggressive percentage rent clauses in new leases right now?"
+    "open_thread": "With CAM costs rising as insurance and financing expenses stay elevated, are tenants better off pushing for a hard CAM cap or negotiating a narrower list of what expenses the landlord can include in CAM?"
   },
   "schedule": [
-    {
-      "concept": "FFO and AFFO",
-      "taught_at": 31,
-      "due_at": 63,
-      "stage": 2
-    },
     {
       "concept": "1031 exchange",
       "taught_at": 32,
@@ -846,8 +850,8 @@
     {
       "concept": "Price per square foot",
       "taught_at": 49,
-      "due_at": 63,
-      "stage": 1
+      "due_at": 88,
+      "stage": 2
     },
     {
       "concept": "The four asset classes",
@@ -991,6 +995,12 @@
       "concept": "Percentage rent",
       "taught_at": 73,
       "due_at": 74,
+      "stage": 0
+    },
+    {
+      "concept": "Common area maintenance (CAM) reconciliation.",
+      "taught_at": 74,
+      "due_at": 75,
       "stage": 0
     }
   ]
