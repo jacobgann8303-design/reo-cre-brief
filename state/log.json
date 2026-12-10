@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 29,
-  "streak": 75,
+  "concept_index": 30,
+  "streak": 76,
   "entries": [
     {
       "date": "2026-08-25",
@@ -742,17 +742,27 @@
         "1031 exchange"
       ],
       "open_thread": "With CMBS loans stuck past maturity as rates hold above 5%, what happens first \u2014 do lenders extend and pretend, or do we start seeing forced sales hit the market in 2027?"
+    },
+    {
+      "date": "2026-12-10",
+      "treasury_10y": 5.01,
+      "concept": "REIT structure",
+      "reviewed": [
+        "The four asset classes",
+        "Going-in vs. exit cap rate"
+      ],
+      "open_thread": "With MAA's dividend yield now nearly matching the 10-year Treasury, what would have to change \u2014 rates falling, dividends rising, or price dropping further \u2014 before institutional buyers step back in?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-08",
+    "date": "2026-12-10",
     "treasury_10y": 5.01,
-    "concept": "CMBS",
+    "concept": "REIT structure",
     "reviewed": [
-      "Cash-on-cash return",
-      "1031 exchange"
+      "The four asset classes",
+      "Going-in vs. exit cap rate"
     ],
-    "open_thread": "With CMBS loans stuck past maturity as rates hold above 5%, what happens first \u2014 do lenders extend and pretend, or do we start seeing forced sales hit the market in 2027?"
+    "open_thread": "With MAA's dividend yield now nearly matching the 10-year Treasury, what would have to change \u2014 rates falling, dividends rising, or price dropping further \u2014 before institutional buyers step back in?"
   },
   "schedule": [
     {
@@ -860,8 +870,8 @@
     {
       "concept": "The four asset classes",
       "taught_at": 50,
-      "due_at": 64,
-      "stage": 1
+      "due_at": 90,
+      "stage": 2
     },
     {
       "concept": "The 10-year Treasury and cap rate spread",
@@ -938,8 +948,8 @@
     {
       "concept": "Going-in vs. exit cap rate",
       "taught_at": 63,
-      "due_at": 64,
-      "stage": 0
+      "due_at": 80,
+      "stage": 1
     },
     {
       "concept": "Pro forma",
@@ -1011,6 +1021,12 @@
       "concept": "CMBS",
       "taught_at": 75,
       "due_at": 76,
+      "stage": 0
+    },
+    {
+      "concept": "REIT structure",
+      "taught_at": 76,
+      "due_at": 77,
       "stage": 0
     }
   ]
