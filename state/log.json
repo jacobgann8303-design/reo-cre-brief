@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 30,
-  "streak": 76,
+  "concept_index": 31,
+  "streak": 77,
   "entries": [
     {
       "date": "2026-08-25",
@@ -752,25 +752,29 @@
         "Going-in vs. exit cap rate"
       ],
       "open_thread": "With MAA's dividend yield now nearly matching the 10-year Treasury, what would have to change \u2014 rates falling, dividends rising, or price dropping further \u2014 before institutional buyers step back in?"
+    },
+    {
+      "date": "2026-12-11",
+      "treasury_10y": 4.92,
+      "concept": "FFO and AFFO",
+      "reviewed": [
+        "Opportunity zones.",
+        "Pro forma"
+      ],
+      "open_thread": "If AFFO is the more honest cash measure, why do some REITs only report FFO \u2014 and what should that tell you about management?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-10",
-    "treasury_10y": 5.01,
-    "concept": "REIT structure",
+    "date": "2026-12-11",
+    "treasury_10y": 4.92,
+    "concept": "FFO and AFFO",
     "reviewed": [
-      "The four asset classes",
-      "Going-in vs. exit cap rate"
+      "Opportunity zones.",
+      "Pro forma"
     ],
-    "open_thread": "With MAA's dividend yield now nearly matching the 10-year Treasury, what would have to change \u2014 rates falling, dividends rising, or price dropping further \u2014 before institutional buyers step back in?"
+    "open_thread": "If AFFO is the more honest cash measure, why do some REITs only report FFO \u2014 and what should that tell you about management?"
   },
   "schedule": [
-    {
-      "concept": "Opportunity zones.",
-      "taught_at": 33,
-      "due_at": 65,
-      "stage": 2
-    },
     {
       "concept": "Sale-leaseback",
       "taught_at": 34,
@@ -954,8 +958,8 @@
     {
       "concept": "Pro forma",
       "taught_at": 64,
-      "due_at": 65,
-      "stage": 0
+      "due_at": 81,
+      "stage": 1
     },
     {
       "concept": "Offering memorandum",
@@ -1027,6 +1031,12 @@
       "concept": "REIT structure",
       "taught_at": 76,
       "due_at": 77,
+      "stage": 0
+    },
+    {
+      "concept": "FFO and AFFO",
+      "taught_at": 77,
+      "due_at": 78,
       "stage": 0
     }
   ]
