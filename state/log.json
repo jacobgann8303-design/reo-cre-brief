@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 31,
-  "streak": 77,
+  "concept_index": 32,
+  "streak": 78,
   "entries": [
     {
       "date": "2026-08-25",
@@ -762,17 +762,27 @@
         "Pro forma"
       ],
       "open_thread": "If AFFO is the more honest cash measure, why do some REITs only report FFO \u2014 and what should that tell you about management?"
+    },
+    {
+      "date": "2026-12-12",
+      "treasury_10y": 4.93,
+      "concept": "1031 exchange",
+      "reviewed": [
+        "The 10-year Treasury and cap rate spread",
+        "Offering memorandum"
+      ],
+      "open_thread": "What happens to a 1031 exchange if the replacement property falls through after the 45-day identification window closes?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-11",
-    "treasury_10y": 4.92,
-    "concept": "FFO and AFFO",
+    "date": "2026-12-12",
+    "treasury_10y": 4.93,
+    "concept": "1031 exchange",
     "reviewed": [
-      "Opportunity zones.",
-      "Pro forma"
+      "The 10-year Treasury and cap rate spread",
+      "Offering memorandum"
     ],
-    "open_thread": "If AFFO is the more honest cash measure, why do some REITs only report FFO \u2014 and what should that tell you about management?"
+    "open_thread": "What happens to a 1031 exchange if the replacement property falls through after the 45-day identification window closes?"
   },
   "schedule": [
     {
@@ -880,8 +890,8 @@
     {
       "concept": "The 10-year Treasury and cap rate spread",
       "taught_at": 51,
-      "due_at": 66,
-      "stage": 1
+      "due_at": 92,
+      "stage": 2
     },
     {
       "concept": "Basis point",
@@ -964,8 +974,8 @@
     {
       "concept": "Offering memorandum",
       "taught_at": 65,
-      "due_at": 66,
-      "stage": 0
+      "due_at": 82,
+      "stage": 1
     },
     {
       "concept": "Due diligence period",
@@ -1037,6 +1047,12 @@
       "concept": "FFO and AFFO",
       "taught_at": 77,
       "due_at": 78,
+      "stage": 0
+    },
+    {
+      "concept": "1031 exchange",
+      "taught_at": 78,
+      "due_at": 79,
       "stage": 0
     }
   ]
