@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 32,
-  "streak": 78,
+  "concept_index": 33,
+  "streak": 79,
   "entries": [
     {
       "date": "2026-08-25",
@@ -772,25 +772,29 @@
         "Offering memorandum"
       ],
       "open_thread": "What happens to a 1031 exchange if the replacement property falls through after the 45-day identification window closes?"
+    },
+    {
+      "date": "2026-12-15",
+      "treasury_10y": 4.88,
+      "concept": "Opportunity zones.",
+      "reviewed": [
+        "Sale-leaseback",
+        "Basis point"
+      ],
+      "open_thread": "If the 10-year Treasury stays near 5% through 2027, does the 10-year hold requirement for full OZ tax exclusion still make economic sense compared to paying capital gains now and buying Treasuries?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-12",
-    "treasury_10y": 4.93,
-    "concept": "1031 exchange",
+    "date": "2026-12-15",
+    "treasury_10y": 4.88,
+    "concept": "Opportunity zones.",
     "reviewed": [
-      "The 10-year Treasury and cap rate spread",
-      "Offering memorandum"
+      "Sale-leaseback",
+      "Basis point"
     ],
-    "open_thread": "What happens to a 1031 exchange if the replacement property falls through after the 45-day identification window closes?"
+    "open_thread": "If the 10-year Treasury stays near 5% through 2027, does the 10-year hold requirement for full OZ tax exclusion still make economic sense compared to paying capital gains now and buying Treasuries?"
   },
   "schedule": [
-    {
-      "concept": "Sale-leaseback",
-      "taught_at": 34,
-      "due_at": 67,
-      "stage": 2
-    },
     {
       "concept": "Ground lease",
       "taught_at": 35,
@@ -896,8 +900,8 @@
     {
       "concept": "Basis point",
       "taught_at": 52,
-      "due_at": 67,
-      "stage": 1
+      "due_at": 93,
+      "stage": 2
     },
     {
       "concept": "Vacancy vs. availability",
@@ -1053,6 +1057,12 @@
       "concept": "1031 exchange",
       "taught_at": 78,
       "due_at": 79,
+      "stage": 0
+    },
+    {
+      "concept": "Opportunity zones.",
+      "taught_at": 79,
+      "due_at": 80,
       "stage": 0
     }
   ]
