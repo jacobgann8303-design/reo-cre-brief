@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 33,
-  "streak": 79,
+  "concept_index": 34,
+  "streak": 80,
   "entries": [
     {
       "date": "2026-08-25",
@@ -782,25 +782,29 @@
         "Basis point"
       ],
       "open_thread": "If the 10-year Treasury stays near 5% through 2027, does the 10-year hold requirement for full OZ tax exclusion still make economic sense compared to paying capital gains now and buying Treasuries?"
+    },
+    {
+      "date": "2026-12-16",
+      "treasury_10y": 4.86,
+      "concept": "Sale-leaseback",
+      "reviewed": [
+        "Due diligence period",
+        "Ground lease"
+      ],
+      "open_thread": "As the spread between cap rates and Treasury yields compresses, at what point does a sale-leaseback stop making financial sense for the seller compared to simply refinancing and keeping the asset?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-15",
-    "treasury_10y": 4.88,
-    "concept": "Opportunity zones.",
+    "date": "2026-12-16",
+    "treasury_10y": 4.86,
+    "concept": "Sale-leaseback",
     "reviewed": [
-      "Sale-leaseback",
-      "Basis point"
+      "Due diligence period",
+      "Ground lease"
     ],
-    "open_thread": "If the 10-year Treasury stays near 5% through 2027, does the 10-year hold requirement for full OZ tax exclusion still make economic sense compared to paying capital gains now and buying Treasuries?"
+    "open_thread": "As the spread between cap rates and Treasury yields compresses, at what point does a sale-leaseback stop making financial sense for the seller compared to simply refinancing and keeping the asset?"
   },
   "schedule": [
-    {
-      "concept": "Ground lease",
-      "taught_at": 35,
-      "due_at": 68,
-      "stage": 2
-    },
     {
       "concept": "Development spread",
       "taught_at": 36,
@@ -984,8 +988,8 @@
     {
       "concept": "Due diligence period",
       "taught_at": 66,
-      "due_at": 67,
-      "stage": 0
+      "due_at": 84,
+      "stage": 1
     },
     {
       "concept": "Triple net (NNN) vs. gross vs. modified gross",
@@ -1063,6 +1067,12 @@
       "concept": "Opportunity zones.",
       "taught_at": 79,
       "due_at": 80,
+      "stage": 0
+    },
+    {
+      "concept": "Sale-leaseback",
+      "taught_at": 80,
+      "due_at": 81,
       "stage": 0
     }
   ]
