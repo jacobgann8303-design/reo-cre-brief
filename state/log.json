@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 34,
-  "streak": 80,
+  "concept_index": 35,
+  "streak": 81,
   "entries": [
     {
       "date": "2026-08-25",
@@ -792,17 +792,27 @@
         "Ground lease"
       ],
       "open_thread": "As the spread between cap rates and Treasury yields compresses, at what point does a sale-leaseback stop making financial sense for the seller compared to simply refinancing and keeping the asset?"
+    },
+    {
+      "date": "2026-12-16",
+      "treasury_10y": 4.86,
+      "concept": "Ground lease",
+      "reviewed": [
+        "Vacancy vs. availability",
+        "Triple net (NNN) vs. gross vs. modified gross"
+      ],
+      "open_thread": "As Treasury yields stay elevated near 5%, at what point does a ground lease become less attractive to a developer than simply buying the land outright \u2014 and what variables tip that decision?"
     }
   ],
   "last_entry": {
     "date": "2026-12-16",
     "treasury_10y": 4.86,
-    "concept": "Sale-leaseback",
+    "concept": "Ground lease",
     "reviewed": [
-      "Due diligence period",
-      "Ground lease"
+      "Vacancy vs. availability",
+      "Triple net (NNN) vs. gross vs. modified gross"
     ],
-    "open_thread": "As the spread between cap rates and Treasury yields compresses, at what point does a sale-leaseback stop making financial sense for the seller compared to simply refinancing and keeping the asset?"
+    "open_thread": "As Treasury yields stay elevated near 5%, at what point does a ground lease become less attractive to a developer than simply buying the land outright \u2014 and what variables tip that decision?"
   },
   "schedule": [
     {
@@ -910,8 +920,8 @@
     {
       "concept": "Vacancy vs. availability",
       "taught_at": 53,
-      "due_at": 68,
-      "stage": 1
+      "due_at": 95,
+      "stage": 2
     },
     {
       "concept": "Absorption",
@@ -994,8 +1004,8 @@
     {
       "concept": "Triple net (NNN) vs. gross vs. modified gross",
       "taught_at": 67,
-      "due_at": 68,
-      "stage": 0
+      "due_at": 85,
+      "stage": 1
     },
     {
       "concept": "Tenant improvement allowance and leasing commissions",
@@ -1073,6 +1083,12 @@
       "concept": "Sale-leaseback",
       "taught_at": 80,
       "due_at": 81,
+      "stage": 0
+    },
+    {
+      "concept": "Ground lease",
+      "taught_at": 81,
+      "due_at": 82,
       "stage": 0
     }
   ]
