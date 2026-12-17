@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 35,
-  "streak": 81,
+  "concept_index": 36,
+  "streak": 82,
   "entries": [
     {
       "date": "2026-08-25",
@@ -802,17 +802,27 @@
         "Triple net (NNN) vs. gross vs. modified gross"
       ],
       "open_thread": "As Treasury yields stay elevated near 5%, at what point does a ground lease become less attractive to a developer than simply buying the land outright \u2014 and what variables tip that decision?"
+    },
+    {
+      "date": "2026-12-17",
+      "treasury_10y": 4.84,
+      "concept": "Development spread",
+      "reviewed": [
+        "Absorption",
+        "Tenant improvement allowance and leasing commissions"
+      ],
+      "open_thread": "If cap rates have only partially adjusted to higher Treasuries, what has prevented full pass-through \u2014 and how does that change when distressed loans force sales?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-16",
-    "treasury_10y": 4.86,
-    "concept": "Ground lease",
+    "date": "2026-12-17",
+    "treasury_10y": 4.84,
+    "concept": "Development spread",
     "reviewed": [
-      "Vacancy vs. availability",
-      "Triple net (NNN) vs. gross vs. modified gross"
+      "Absorption",
+      "Tenant improvement allowance and leasing commissions"
     ],
-    "open_thread": "As Treasury yields stay elevated near 5%, at what point does a ground lease become less attractive to a developer than simply buying the land outright \u2014 and what variables tip that decision?"
+    "open_thread": "If cap rates have only partially adjusted to higher Treasuries, what has prevented full pass-through \u2014 and how does that change when distressed loans force sales?"
   },
   "schedule": [
     {
@@ -926,8 +936,8 @@
     {
       "concept": "Absorption",
       "taught_at": 54,
-      "due_at": 69,
-      "stage": 1
+      "due_at": 96,
+      "stage": 2
     },
     {
       "concept": "Class A / B / C",
@@ -1010,8 +1020,8 @@
     {
       "concept": "Tenant improvement allowance and leasing commissions",
       "taught_at": 68,
-      "due_at": 69,
-      "stage": 0
+      "due_at": 86,
+      "stage": 1
     },
     {
       "concept": "Free rent and effective rent",
