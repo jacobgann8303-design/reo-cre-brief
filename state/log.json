@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 36,
-  "streak": 82,
+  "concept_index": 37,
+  "streak": 83,
   "entries": [
     {
       "date": "2026-08-25",
@@ -812,31 +812,29 @@
         "Tenant improvement allowance and leasing commissions"
       ],
       "open_thread": "If cap rates have only partially adjusted to higher Treasuries, what has prevented full pass-through \u2014 and how does that change when distressed loans force sales?"
+    },
+    {
+      "date": "2026-12-18",
+      "treasury_10y": 4.9,
+      "concept": "Construction loan draw schedule.",
+      "reviewed": [
+        "Development spread",
+        "Construction loan draw schedule."
+      ],
+      "open_thread": "If a developer's draw schedule falls behind and the construction loan matures before completion, what determines whether the lender grants an extension versus calling the loan?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-17",
-    "treasury_10y": 4.84,
-    "concept": "Development spread",
+    "date": "2026-12-18",
+    "treasury_10y": 4.9,
+    "concept": "Construction loan draw schedule.",
     "reviewed": [
-      "Absorption",
-      "Tenant improvement allowance and leasing commissions"
+      "Development spread",
+      "Construction loan draw schedule."
     ],
-    "open_thread": "If cap rates have only partially adjusted to higher Treasuries, what has prevented full pass-through \u2014 and how does that change when distressed loans force sales?"
+    "open_thread": "If a developer's draw schedule falls behind and the construction loan matures before completion, what determines whether the lender grants an extension versus calling the loan?"
   },
   "schedule": [
-    {
-      "concept": "Development spread",
-      "taught_at": 36,
-      "due_at": 70,
-      "stage": 2
-    },
-    {
-      "concept": "Construction loan draw schedule.",
-      "taught_at": 37,
-      "due_at": 70,
-      "stage": 2
-    },
     {
       "concept": "Preferred equity vs. mezzanine debt",
       "taught_at": 38,
@@ -1099,6 +1097,12 @@
       "concept": "Ground lease",
       "taught_at": 81,
       "due_at": 82,
+      "stage": 0
+    },
+    {
+      "concept": "Construction loan draw schedule.",
+      "taught_at": 83,
+      "due_at": 84,
       "stage": 0
     }
   ]
