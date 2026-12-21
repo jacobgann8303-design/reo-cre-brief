@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 37,
-  "streak": 83,
+  "concept_index": 38,
+  "streak": 84,
   "entries": [
     {
       "date": "2026-08-25",
@@ -822,17 +822,27 @@
         "Construction loan draw schedule."
       ],
       "open_thread": "If a developer's draw schedule falls behind and the construction loan matures before completion, what determines whether the lender grants an extension versus calling the loan?"
+    },
+    {
+      "date": "2026-12-21",
+      "treasury_10y": 4.99,
+      "concept": "Preferred equity vs. mezzanine debt",
+      "reviewed": [
+        "Class A / B / C",
+        "Free rent and effective rent"
+      ],
+      "open_thread": "When a mezz lender forecloses on an ownership interest rather than the property itself, what happens to the senior loan \u2014 does it get called, assumed, or left in place?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-18",
-    "treasury_10y": 4.9,
-    "concept": "Construction loan draw schedule.",
+    "date": "2026-12-21",
+    "treasury_10y": 4.99,
+    "concept": "Preferred equity vs. mezzanine debt",
     "reviewed": [
-      "Development spread",
-      "Construction loan draw schedule."
+      "Class A / B / C",
+      "Free rent and effective rent"
     ],
-    "open_thread": "If a developer's draw schedule falls behind and the construction loan matures before completion, what determines whether the lender grants an extension versus calling the loan?"
+    "open_thread": "When a mezz lender forecloses on an ownership interest rather than the property itself, what happens to the senior loan \u2014 does it get called, assumed, or left in place?"
   },
   "schedule": [
     {
@@ -940,8 +950,8 @@
     {
       "concept": "Class A / B / C",
       "taught_at": 55,
-      "due_at": 70,
-      "stage": 1
+      "due_at": 98,
+      "stage": 2
     },
     {
       "concept": "Leasable vs. rentable vs. usable square feet",
@@ -1024,8 +1034,8 @@
     {
       "concept": "Free rent and effective rent",
       "taught_at": 69,
-      "due_at": 70,
-      "stage": 0
+      "due_at": 88,
+      "stage": 1
     },
     {
       "concept": "Escalations and CPI bumps.",
