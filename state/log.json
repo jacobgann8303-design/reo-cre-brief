@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 39,
-  "streak": 85,
+  "concept_index": 40,
+  "streak": 86,
   "entries": [
     {
       "date": "2026-08-25",
@@ -842,17 +842,27 @@
         "Preferred equity vs. mezzanine debt"
       ],
       "open_thread": "If Allen industrial rents are rising while Dallas-wide rents are flat, what data source would a lender use to verify which submarket a property actually sits in \u2014 and can a borrower argue for a more favorable submarket boundary?"
+    },
+    {
+      "date": "2026-12-23",
+      "treasury_10y": 5.02,
+      "concept": "Comparable sales (comps)",
+      "reviewed": [
+        "Leasable vs. rentable vs. usable square feet",
+        "Anchor tenant and co-tenancy clauses"
+      ],
+      "open_thread": "When a market is thin \u2014 very few recent sales \u2014 how do appraisers adjust for stale or geographically distant comps, and can a borrower challenge an appraisal that relies on them?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-22",
-    "treasury_10y": 4.98,
-    "concept": "Submarket",
+    "date": "2026-12-23",
+    "treasury_10y": 5.02,
+    "concept": "Comparable sales (comps)",
     "reviewed": [
-      "Escalations and CPI bumps.",
-      "Preferred equity vs. mezzanine debt"
+      "Leasable vs. rentable vs. usable square feet",
+      "Anchor tenant and co-tenancy clauses"
     ],
-    "open_thread": "If Allen industrial rents are rising while Dallas-wide rents are flat, what data source would a lender use to verify which submarket a property actually sits in \u2014 and can a borrower argue for a more favorable submarket boundary?"
+    "open_thread": "When a market is thin \u2014 very few recent sales \u2014 how do appraisers adjust for stale or geographically distant comps, and can a borrower challenge an appraisal that relies on them?"
   },
   "schedule": [
     {
@@ -960,8 +970,8 @@
     {
       "concept": "Leasable vs. rentable vs. usable square feet",
       "taught_at": 56,
-      "due_at": 72,
-      "stage": 1
+      "due_at": 100,
+      "stage": 2
     },
     {
       "concept": "Debt service coverage ratio",
@@ -1050,8 +1060,8 @@
     {
       "concept": "Anchor tenant and co-tenancy clauses",
       "taught_at": 71,
-      "due_at": 72,
-      "stage": 0
+      "due_at": 90,
+      "stage": 1
     },
     {
       "concept": "Lease rollover risk and the maturity wall.",
