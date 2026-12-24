@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 40,
-  "streak": 86,
+  "concept_index": 41,
+  "streak": 87,
   "entries": [
     {
       "date": "2026-08-25",
@@ -852,17 +852,27 @@
         "Anchor tenant and co-tenancy clauses"
       ],
       "open_thread": "When a market is thin \u2014 very few recent sales \u2014 how do appraisers adjust for stale or geographically distant comps, and can a borrower challenge an appraisal that relies on them?"
+    },
+    {
+      "date": "2026-12-24",
+      "treasury_10y": 5.02,
+      "concept": "Replacement cost",
+      "reviewed": [
+        "Debt service coverage ratio",
+        "Lease rollover risk and the maturity wall."
+      ],
+      "open_thread": "If a property trades well below replacement cost but the asset class is out of favor (like office), does replacement cost still protect existing owners \u2014 or does it only matter when demand is healthy enough for tenants to fill the building?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "treasury_10y": 5.02,
-    "concept": "Comparable sales (comps)",
+    "concept": "Replacement cost",
     "reviewed": [
-      "Leasable vs. rentable vs. usable square feet",
-      "Anchor tenant and co-tenancy clauses"
+      "Debt service coverage ratio",
+      "Lease rollover risk and the maturity wall."
     ],
-    "open_thread": "When a market is thin \u2014 very few recent sales \u2014 how do appraisers adjust for stale or geographically distant comps, and can a borrower challenge an appraisal that relies on them?"
+    "open_thread": "If a property trades well below replacement cost but the asset class is out of favor (like office), does replacement cost still protect existing owners \u2014 or does it only matter when demand is healthy enough for tenants to fill the building?"
   },
   "schedule": [
     {
@@ -976,8 +986,8 @@
     {
       "concept": "Debt service coverage ratio",
       "taught_at": 57,
-      "due_at": 73,
-      "stage": 1
+      "due_at": 101,
+      "stage": 2
     },
     {
       "concept": "Loan-to-value and loan-to-cost",
@@ -1066,8 +1076,8 @@
     {
       "concept": "Lease rollover risk and the maturity wall.",
       "taught_at": 72,
-      "due_at": 73,
-      "stage": 0
+      "due_at": 91,
+      "stage": 1
     },
     {
       "concept": "Percentage rent",
