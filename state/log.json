@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 41,
-  "streak": 87,
+  "concept_index": 42,
+  "streak": 88,
   "entries": [
     {
       "date": "2026-08-25",
@@ -862,25 +862,29 @@
         "Lease rollover risk and the maturity wall."
       ],
       "open_thread": "If a property trades well below replacement cost but the asset class is out of favor (like office), does replacement cost still protect existing owners \u2014 or does it only matter when demand is healthy enough for tenants to fill the building?"
+    },
+    {
+      "date": "2026-12-25",
+      "treasury_10y": 5.02,
+      "concept": "Supply pipeline",
+      "reviewed": [
+        "Submarket",
+        "Loan-to-value and loan-to-cost"
+      ],
+      "open_thread": "If the industrial pipeline is at a record 400 million square feet nationally, which submarkets absorb that supply easily and which ones get hurt \u2014 and what makes the difference?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "treasury_10y": 5.02,
-    "concept": "Replacement cost",
+    "concept": "Supply pipeline",
     "reviewed": [
-      "Debt service coverage ratio",
-      "Lease rollover risk and the maturity wall."
+      "Submarket",
+      "Loan-to-value and loan-to-cost"
     ],
-    "open_thread": "If a property trades well below replacement cost but the asset class is out of favor (like office), does replacement cost still protect existing owners \u2014 or does it only matter when demand is healthy enough for tenants to fill the building?"
+    "open_thread": "If the industrial pipeline is at a record 400 million square feet nationally, which submarkets absorb that supply easily and which ones get hurt \u2014 and what makes the difference?"
   },
   "schedule": [
-    {
-      "concept": "Submarket",
-      "taught_at": 39,
-      "due_at": 74,
-      "stage": 2
-    },
     {
       "concept": "Comparable sales (comps)",
       "taught_at": 40,
@@ -992,8 +996,8 @@
     {
       "concept": "Loan-to-value and loan-to-cost",
       "taught_at": 58,
-      "due_at": 74,
-      "stage": 1
+      "due_at": 102,
+      "stage": 2
     },
     {
       "concept": "The capital stack",
