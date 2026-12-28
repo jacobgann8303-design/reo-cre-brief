@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 42,
-  "streak": 88,
+  "concept_index": 43,
+  "streak": 89,
   "entries": [
     {
       "date": "2026-08-25",
@@ -872,25 +872,29 @@
         "Loan-to-value and loan-to-cost"
       ],
       "open_thread": "If the industrial pipeline is at a record 400 million square feet nationally, which submarkets absorb that supply easily and which ones get hurt \u2014 and what makes the difference?"
+    },
+    {
+      "date": "2026-12-28",
+      "treasury_10y": 5.04,
+      "concept": "Migration and household formation",
+      "reviewed": [
+        "Percentage rent",
+        "Comparable sales (comps)"
+      ],
+      "open_thread": "If two Sun Belt metros have identical migration numbers but one has twice the apartment construction pipeline, which one is better for a landlord right now \u2014 and how do you tell when new supply finally tips the balance against rent growth?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-25",
-    "treasury_10y": 5.02,
-    "concept": "Supply pipeline",
+    "date": "2026-12-28",
+    "treasury_10y": 5.04,
+    "concept": "Migration and household formation",
     "reviewed": [
-      "Submarket",
-      "Loan-to-value and loan-to-cost"
+      "Percentage rent",
+      "Comparable sales (comps)"
     ],
-    "open_thread": "If the industrial pipeline is at a record 400 million square feet nationally, which submarkets absorb that supply easily and which ones get hurt \u2014 and what makes the difference?"
+    "open_thread": "If two Sun Belt metros have identical migration numbers but one has twice the apartment construction pipeline, which one is better for a landlord right now \u2014 and how do you tell when new supply finally tips the balance against rent growth?"
   },
   "schedule": [
-    {
-      "concept": "Comparable sales (comps)",
-      "taught_at": 40,
-      "due_at": 75,
-      "stage": 2
-    },
     {
       "concept": "Replacement cost",
       "taught_at": 41,
@@ -1086,8 +1090,8 @@
     {
       "concept": "Percentage rent",
       "taught_at": 73,
-      "due_at": 74,
-      "stage": 0
+      "due_at": 93,
+      "stage": 1
     },
     {
       "concept": "Common area maintenance (CAM) reconciliation.",
