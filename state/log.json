@@ -1,7 +1,7 @@
 {
   "reit": "MAA",
-  "concept_index": 43,
-  "streak": 89,
+  "concept_index": 44,
+  "streak": 90,
   "entries": [
     {
       "date": "2026-08-25",
@@ -882,17 +882,27 @@
         "Comparable sales (comps)"
       ],
       "open_thread": "If two Sun Belt metros have identical migration numbers but one has twice the apartment construction pipeline, which one is better for a landlord right now \u2014 and how do you tell when new supply finally tips the balance against rent growth?"
+    },
+    {
+      "date": "2026-12-29",
+      "treasury_10y": 5.04,
+      "concept": "Broker vs. principal vs. advisor",
+      "reviewed": [
+        "The capital stack",
+        "Common area maintenance (CAM) reconciliation."
+      ],
+      "open_thread": "When a broker represents both the buyer and the seller in the same deal \u2014 called dual agency \u2014 whose interest actually gets protected, and how do buyers guard against it?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "treasury_10y": 5.04,
-    "concept": "Migration and household formation",
+    "concept": "Broker vs. principal vs. advisor",
     "reviewed": [
-      "Percentage rent",
-      "Comparable sales (comps)"
+      "The capital stack",
+      "Common area maintenance (CAM) reconciliation."
     ],
-    "open_thread": "If two Sun Belt metros have identical migration numbers but one has twice the apartment construction pipeline, which one is better for a landlord right now \u2014 and how do you tell when new supply finally tips the balance against rent growth?"
+    "open_thread": "When a broker represents both the buyer and the seller in the same deal \u2014 called dual agency \u2014 whose interest actually gets protected, and how do buyers guard against it?"
   },
   "schedule": [
     {
@@ -1006,8 +1016,8 @@
     {
       "concept": "The capital stack",
       "taught_at": 59,
-      "due_at": 75,
-      "stage": 1
+      "due_at": 104,
+      "stage": 2
     },
     {
       "concept": "Equity waterfall and promote",
@@ -1096,8 +1106,8 @@
     {
       "concept": "Common area maintenance (CAM) reconciliation.",
       "taught_at": 74,
-      "due_at": 75,
-      "stage": 0
+      "due_at": 94,
+      "stage": 1
     },
     {
       "concept": "CMBS",
