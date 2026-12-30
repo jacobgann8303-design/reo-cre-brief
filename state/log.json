@@ -1,14 +1,8 @@
 {
   "reit": "MAA",
-  "concept_index": 44,
-  "streak": 90,
+  "concept_index": 45,
+  "streak": 91,
   "entries": [
-    {
-      "date": "2026-08-25",
-      "treasury_10y": 4.74,
-      "concept": "Cap rate",
-      "open_thread": "why does the spread between cap rates and the 10-year matter to lenders and what happens when it collapses"
-    },
     {
       "date": "2026-08-25",
       "treasury_10y": 4.74,
@@ -892,25 +886,29 @@
         "Common area maintenance (CAM) reconciliation."
       ],
       "open_thread": "When a broker represents both the buyer and the seller in the same deal \u2014 called dual agency \u2014 whose interest actually gets protected, and how do buyers guard against it?"
+    },
+    {
+      "date": "2026-12-30",
+      "treasury_10y": 5.07,
+      "concept": "The CRE career ladder",
+      "reviewed": [
+        "Replacement cost",
+        "CMBS"
+      ],
+      "open_thread": "At which rung of the CRE career ladder does carried interest typically kick in, and how does that change the incentives of the person structuring your deal?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-29",
-    "treasury_10y": 5.04,
-    "concept": "Broker vs. principal vs. advisor",
+    "date": "2026-12-30",
+    "treasury_10y": 5.07,
+    "concept": "The CRE career ladder",
     "reviewed": [
-      "The capital stack",
-      "Common area maintenance (CAM) reconciliation."
+      "Replacement cost",
+      "CMBS"
     ],
-    "open_thread": "When a broker represents both the buyer and the seller in the same deal \u2014 called dual agency \u2014 whose interest actually gets protected, and how do buyers guard against it?"
+    "open_thread": "At which rung of the CRE career ladder does carried interest typically kick in, and how does that change the incentives of the person structuring your deal?"
   },
   "schedule": [
-    {
-      "concept": "Replacement cost",
-      "taught_at": 41,
-      "due_at": 76,
-      "stage": 2
-    },
     {
       "concept": "Supply pipeline",
       "taught_at": 42,
@@ -1112,8 +1110,8 @@
     {
       "concept": "CMBS",
       "taught_at": 75,
-      "due_at": 76,
-      "stage": 0
+      "due_at": 95,
+      "stage": 1
     },
     {
       "concept": "REIT structure",
