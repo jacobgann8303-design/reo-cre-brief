@@ -1,18 +1,8 @@
 {
   "reit": "MAA",
-  "concept_index": 46,
-  "streak": 92,
+  "concept_index": 1,
+  "streak": 93,
   "entries": [
-    {
-      "date": "2026-08-25",
-      "treasury_10y": 4.74,
-      "concept": "Price per square foot",
-      "reviewed": [
-        "Cap rate",
-        "NOI"
-      ],
-      "open_thread": "how does price per square foot interact with cap rate \u2014 can a building be cheap on price/sf but expensive on cap rate at the same time, and what would that tell you?"
-    },
     {
       "date": "2026-08-26",
       "treasury_10y": 4.7,
@@ -899,25 +889,29 @@
         "IRR vs. equity multiple"
       ],
       "open_thread": "If two buyers run ARGUS on the same building and use different vacancy assumptions, what process do professionals use to stress-test whose assumption is more defensible?"
+    },
+    {
+      "date": "2027-01-01",
+      "treasury_10y": 5.06,
+      "concept": "Cap rate",
+      "reviewed": [
+        "REIT structure",
+        "Supply pipeline"
+      ],
+      "open_thread": "If the 10-year Treasury keeps rising in 2027 and cap rates have to rise with it, which property type \u2014 office, industrial, or multifamily \u2014 has the NOI most likely to grow fast enough to offset the price pressure, and why?"
     }
   ],
   "last_entry": {
-    "date": "2026-12-31",
-    "treasury_10y": 5.07,
-    "concept": "ARGUS",
+    "date": "2027-01-01",
+    "treasury_10y": 5.06,
+    "concept": "Cap rate",
     "reviewed": [
-      "Equity waterfall and promote",
-      "IRR vs. equity multiple"
+      "REIT structure",
+      "Supply pipeline"
     ],
-    "open_thread": "If two buyers run ARGUS on the same building and use different vacancy assumptions, what process do professionals use to stress-test whose assumption is more defensible?"
+    "open_thread": "If the 10-year Treasury keeps rising in 2027 and cap rates have to rise with it, which property type \u2014 office, industrial, or multifamily \u2014 has the NOI most likely to grow fast enough to offset the price pressure, and why?"
   },
   "schedule": [
-    {
-      "concept": "Supply pipeline",
-      "taught_at": 42,
-      "due_at": 78,
-      "stage": 2
-    },
     {
       "concept": "Migration and household formation",
       "taught_at": 43,
@@ -1119,8 +1113,8 @@
     {
       "concept": "REIT structure",
       "taught_at": 76,
-      "due_at": 77,
-      "stage": 0
+      "due_at": 97,
+      "stage": 1
     },
     {
       "concept": "FFO and AFFO",
